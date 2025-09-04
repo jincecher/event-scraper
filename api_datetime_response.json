@@ -1,0 +1,126 @@
+[
+  [
+    {
+      "eventId": 3054,
+      "createdBy": 1,
+      "eventVenue": {
+        "id": 1925,
+        "venueName": "Fort Kochi Beach",
+        "venueDescription": "",
+        "status": "ACTIVE",
+        "contactName": "",
+        "contactNumber": "",
+        "contactDesignation": "",
+        "eventIsPublic": true
+      },
+      "venueAddress": {
+        "id": 1055,
+        "cityId": 1,
+        "addressLine1": "",
+        "addressLine2": "",
+        "status": "ACTIVE"
+      },
+      "venueSchedules": [
+        {
+          "id": 1896,
+          "eventDuration": 0,
+          "eventStartDateTime": "2025-09-03T18:30:00",
+          "eventEndDateTime": "2025-09-03T18:30:00"
+        }
+      ]
+    }
+  ],
+  [
+    {
+      "eventId": 3055,
+      "createdBy": 1,
+      "eventVenue": {
+        "id": 1926,
+        "venueName": "Kerala",
+        "venueDescription": "",
+        "status": "ACTIVE",
+        "contactName": "",
+        "contactNumber": "",
+        "contactDesignation": "",
+        "eventIsPublic": true
+      },
+      "venueAddress": {
+        "id": 1056,
+        "cityId": 1,
+        "addressLine1": "",
+        "addressLine2": "",
+        "status": "ACTIVE"
+      },
+      "venueSchedules": [
+        {
+          "id": 1897,
+          "eventDuration": 0,
+          "eventStartDateTime": "2025-09-04T04:30:00",
+          "eventEndDateTime": "2025-09-04T04:30:00"
+        }
+      ]
+    }
+  ],
+  [
+    {
+      "eventId": 3056,
+      "createdBy": 1,
+      "eventVenue": {
+        "id": 1927,
+        "venueName": "The Artiste - A Tribute Portfolio Hotel: Kochi",
+        "venueDescription": "",
+        "status": "ACTIVE",
+        "contactName": "",
+        "contactNumber": "",
+        "contactDesignation": "",
+        "eventIsPublic": true
+      },
+      "venueAddress": {
+        "id": 1057,
+        "cityId": 1,
+        "addressLine1": "",
+        "addressLine2": "",
+        "status": "ACTIVE"
+      },
+      "venueSchedules": [
+        {
+          "id": 1898,
+          "eventDuration": 0,
+          "eventStartDateTime": "2025-09-13T11:30:00",
+          "eventEndDateTime": "2025-09-13T11:30:00"
+        }
+      ]
+    }
+  ],
+  [
+    {
+      "eventId": 3057,
+      "createdBy": 1,
+      "eventVenue": {
+        "id": 1928,
+        "venueName": "Rajiv Gandhi Indoor Stadium: Kochi",
+        "venueDescription": "",
+        "status": "ACTIVE",
+        "contactName": "",
+        "contactNumber": "",
+        "contactDesignation": "",
+        "eventIsPublic": true
+      },
+      "venueAddress": {
+        "id": 1058,
+        "cityId": 1,
+        "addressLine1": "",
+        "addressLine2": "",
+        "status": "ACTIVE"
+      },
+      "venueSchedules": [
+        {
+          "id": 1899,
+          "eventDuration": 0,
+          "eventStartDateTime": "2025-09-13T12:00:00",
+          "eventEndDateTime": "2025-09-13T12:00:00"
+        }
+      ]
+    }
+  ]
+]

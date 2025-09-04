@@ -1,0 +1,6 @@
+/__pycache__
+/api_event_responses.json
+/output_events.json
+/static
+/.env
+/api_datetime_responses.json

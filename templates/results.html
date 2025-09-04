@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events-Listing</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #ffffff;
+            color: #000000;
+        }
+        h1 {
+            text-align: center;
+            color: #333333;
+        }
+        .form-container {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        input, button {
+            padding: 10px;
+            font-size: 16px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid #dddddd;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        img {
+            max-width: 100px;
+            height: auto;
+        }
+        .error {
+            color: #ff0000;
+            text-align: center;
+            font-size: 18px;
+        }
+        .event-count {
+            text-align: center;
+            font-size: 18px;
+            color: #555;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Events-Listing</h1>
+    <div class="form-container">
+        <form method="POST" action="/">
+            <div>
+                <label for="country">Enter Country (e.g., India):</label>
+                <input type="text" id="country" name="country" required>
+            </div><br>
+            <div>
+                <label for="location">Enter Location (e.g., Bangalore):</label>
+                <input type="text" id="location" name="location" required>
+            </div><br>
+            <button type="submit">Search Events</button>
+        </form>
+    </div>
+
+    {% if error %}
+        <p class="error">{{ error }}</p>
+    {% endif %}
+
+    {% if events %}
+        <div class="event-count">🔢 Total Events Found: {{ total }}</div>
+        <table>
+            <tr>
+                <th>Event Name</th>
+                <th>Date</th>
+                <th>Location</th>
+                <th>Description</th>
+                <th>Image</th>
+            </tr>
+            {% for event in events %}
+                <tr>
+                    <td>{{ event.name }}</td>
+                    <td>{{ event.date }}</td>
+                    <td>{{ event.location }}</td>
+                    <td>{{ event.description }}</td>
+                    <td>
+                        {% if event.image_file != "N/A" %}
+                            <img src="{{ event.image_file }}" alt="{{ event.name }}" width="300">
+                        {% else %}
+                            No Image
+                        {% endif %}
+                    </td>
+                </tr>
+            {% endfor %}
+        </table>
+    {% else %}
+        <p>No events found. Enter a country and location to search.</p>
+    {% endif %}
+</body>
+</html>

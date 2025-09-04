@@ -1,0 +1,45 @@
+def build_payload(event):
+    return {
+  "eventId": 0,
+  "totalReaction": 0,
+  "eventCategoryId": 1,
+  "eventCategoryName": event.get('category',''),
+  "languageId": 1,
+  "language": "",
+  "eventType": "FREE",
+  "eventNature": "SINGLE_LOCATION",
+  "eventName": event.get('name',''),
+  "eventDescription": event.get('description',''),
+  "eventStatus": "ACTIVE",
+  "createdBy": 0,
+  "updatedBy": 0,
+  "otherDetail1": "string",
+  "otherDetail2": "string",
+  "imageList": [
+    {
+      "id": 0,
+      "imageUrl": event.get('image_file',''),
+      "altText": "string",
+      "isFeatured": 'true',
+      "status": "ACTIVE",
+      "entityType": "string",
+      "createdBy": 0,
+      "description": "string",
+      "mediaType": "image"
+    }
+  ],
+  "featureDate": "2025-08-24T07:35:10.640Z",
+  "genre": "string",
+  "isStreamingEnabled": 'true',
+  "streamingStatus": "NOT_STARTED",
+  "streamUrl": "string",
+  "outputStreamUrl": "string",
+  "streamKey": "string",
+  "termsConditions": "string",
+  "isDigitalEvent": 'true',
+  "referenceEventId": 0,
+  "cityId": 0,
+  "cityName": "string",
+  "isFeaturedEvent": 'true',
+  "isPublished": 'true'
+}
